@@ -1,0 +1,44 @@
+# ── Python cache ──────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# ── Virtual environments ───────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Training scripts (not needed to run app)
+train_bert.py
+train_unified.py
+preprocess.py
+evaluate_model.py
+compare_models.py
+
+# ── Training logs & history ────────────────
+train_log*.txt
+training_history*.csv
+model_comparison_results.csv
+
+# ── Raw & preprocessed datasets ───────────
+train.csv
+test.csv
+validation.csv
+train_preprocessed.csv
+test_preprocessed.csv
+validation_preprocessed.csv
+
+# ── Other trained models (only DeBERTa needed)
+bert_prompt_injection/
+roberta_prompt_injection/
+
+# ── OS / Editor files ─────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

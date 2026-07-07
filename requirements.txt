@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+httpx
+torch
+transformers
+sentencepiece
+scikit-learn
+pandas
+numpy
